@@ -13,7 +13,7 @@
   "dependencies": {
     "@octokit/auth": "^3.0.3",
     "@octokit/core": "^4.2.0",
-    "axios": "^0.27.2",
+    "axios": "^0.30.3",
     "dotenv": "^16.0.1",
     "moment": "^2.29.4"
   },
